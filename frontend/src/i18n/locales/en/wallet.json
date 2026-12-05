@@ -1,0 +1,94 @@
+{
+  "title": "Wallet",
+  "tabs": {
+    "overview": "Overview",
+    "send": "Send",
+    "deposit": "Receive",
+    "history": "History"
+  },
+  "overview": {
+    "totalBalance": "Total Balance",
+    "tonBalance": "{{amount}} TON",
+    "usdtBalance": "{{amount}} USDT",
+    "fiatEquivalent": "≈ {{fiat}}",
+    "connectWallet": "Connect TON Wallet",
+    "disconnect": "Disconnect Wallet",
+    "connectedAs": "Connected: {{address}}",
+    "quickSend": "Send",
+    "quickReceive": "Receive",
+    "refreshBalances": "Refresh Balances"
+  },
+  "send": {
+    "recipientLabel": "Recipient address or .ton domain",
+    "recipientPlaceholder": "EQ... or domain.ton",
+    "amountLabel": "Transfer amount",
+    "amountPlaceholder": "0.00",
+    "memoLabel": "Comment (Memo / Tag)",
+    "memoPlaceholder": "Optional",
+    "assetSelect": "Asset",
+    "available": "Available: {{amount}} {{symbol}}",
+    "sendButton": "Send {{amount}} {{symbol}}",
+    "confirming": "Signing transaction in wallet...",
+    "success": "Transfer sent successfully!",
+    "invalidAddress": "Invalid TON network address",
+    "insufficientFunds": "Insufficient funds on balance"
+  },
+  "deposit": {
+    "title": "Receive Assets",
+    "desc": "Send TON or USDT to your personal address:",
+    "copyAddress": "Copy Address",
+    "shareQr": "Share QR Code",
+    "warning": "Send only TON (The Open Network) assets. Sending other tokens will result in permanent loss."
+  },
+  "history": {
+    "title": "Transaction History",
+    "empty": "No transactions yet",
+    "incoming": "Incoming Transfer",
+    "outgoing": "Outgoing Transfer",
+    "fee": "Network fee: {{fee}} TON",
+    "viewExplorer": "View on TonScan"
+  },
+  "inChat": {
+    "transferButton": "Transfer in Chat",
+    "invoiceButton": "Create Invoice",
+    "receiptTitle": "TON Transfer Receipt",
+    "receiptSent": "You sent {{amount}} {{currency}}",
+    "receiptReceived": "You received {{amount}} {{currency}}",
+    "invoiceTitle": "Payment Invoice",
+    "payInvoice": "Pay {{amount}} {{currency}}",
+    "invoicePaid": "Invoice Paid"
+  },
+  "paperWallet": {
+    "title": "New Wallet (12 Secret Words)",
+    "desc": "Private keys stay strictly on your device — only you have access.",
+    "generateButton": "Create New Address",
+    "mnemonicTitle": "New Wallet (12 Secret Words)",
+    "saveWarning": "Write down these 12 words in a safe place. Only you hold them."
+  },
+  "hub": {
+    "title": "TON & USDT Wallet",
+    "connectBannerTitle": "Personal Wallet for Instant Transfers",
+    "connectBannerDesc": "Connect your wallet in 1 tap — send TON and USDT directly in chats and pay for deals with zero service fees.",
+    "selectWallet": "Choose your wallet:",
+    "popularBadge": "Popular",
+    "watchOnlyPresets": "Sample Public Wallets (Balance Preview):",
+    "watchOnlyMonitoring": "View Only",
+    "customAddressTitle": "View Balance by Wallet Address",
+    "customAddressDesc": "Enter a public TON wallet address (starts with UQ... or EQ...) to track balance and prepare transfers:",
+    "connectAddressButton": "Connect Address",
+    "checkingAddress": "Checking address...",
+    "moreOptionsToggle": "Create a new wallet (12 words) or view sample address",
+    "useGeneratedWallet": "Connect This Wallet"
+  },
+  "invoice": {
+    "title": "Payment Invoice",
+    "statusPending": "Awaiting Payment",
+    "statusCompleted": "Paid",
+    "statusExpired": "Expired",
+    "payButton": "Pay {{amount}} {{currency}}"
+  },
+  "receipt": {
+    "title": "Transfer Receipt",
+    "txHash": "Transaction Hash"
+  }
+}

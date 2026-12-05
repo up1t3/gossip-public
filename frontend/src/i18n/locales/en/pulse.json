@@ -1,0 +1,92 @@
+{
+  "title": "Pulse",
+  "tabs": {
+    "forYou": "For You",
+    "nearby": "Nearby",
+    "subscriptions": "Following",
+    "trends": "Trending",
+    "feed": "All Listings",
+    "zkAttest": "Verify Balance",
+    "escrow": "My Deals"
+  },
+  "stories": {
+    "title": "Stories",
+    "create": "Create Story",
+    "viewAll": "View All"
+  },
+  "createModal": {
+    "title": "New Listing",
+    "quickMode": "Choose a Scenario",
+    "legoMode": "Safety & Privacy",
+    "titleLabel": "What is your listing about?",
+    "titlePlaceholder": "Short and clear: what are you offering or looking for...",
+    "descLabel": "Details & Terms",
+    "descPlaceholder": "Describe terms, preferred payment method, or requirements...",
+    "domainLabel": "Category",
+    "domains": {
+      "p2p": "Currency Exchange",
+      "gig": "Service / Task",
+      "consensus": "Community Poll",
+      "aid": "Fundraiser",
+      "events": "Event / Meetup",
+      "trade": "Safe Deal",
+      "civic": "Poll",
+      "whistleblow": "Public Disclosure"
+    },
+    "accordions": {
+      "trust": "Verified Balance Filter",
+      "escrow": "Step-by-Step Safe Deal",
+      "privacy": "Privacy & Anonymity",
+      "settlement": "Currency & Payment",
+      "spatial": "City & Radius",
+      "quorum": "Voting Threshold"
+    },
+    "publishButton": "Publish Listing",
+    "publishing": "Publishing...",
+    "anonymousToggle": "Hide my name and wallet in the feed",
+    "titleHuman": "New Listing"
+  },
+  "card": {
+    "anonymousAuthor": "Anonymous Member",
+    "reputationScore": "Rating: {{score}}",
+    "expiresIn": "Expires in: {{time}}",
+    "respondButton": "Message",
+    "startDeal": "Safe Deal",
+    "tipTon": "Support TON",
+    "like": "Like",
+    "comments": "Comments ({{count}})",
+    "share": "Share"
+  },
+  "hub": {
+    "title": "Pulse",
+    "subtitle": "Direct exchange, services, fundraisers, and safe deals between people",
+    "tabsFeed": "All Listings",
+    "tabsZkAttest": "Verify Balance",
+    "tabsEscrow": "My Deals",
+    "titleHuman": "Pulse",
+    "subtitleHuman": "Direct exchange, freelancers, and safe escrow deals without middlemen",
+    "tabsFeedHuman": "All Listings",
+    "tabsZkAttestHuman": "Verify Balance",
+    "tabsEscrowHuman": "My Deals"
+  },
+  "feed": {
+    "searchPlaceholder": "What are you looking for? E.g. USDT, design, Moscow...",
+    "geoRadarBtn": "Nearby ({{radius}} km)",
+    "geoRadarOff": "Nearby",
+    "filterAll": "All",
+    "filterP2p": "Exchange",
+    "filterTrade": "Safe Deals",
+    "filterCivic": "Polls",
+    "filterAid": "Fundraisers",
+    "filterGig": "Services & Jobs",
+    "filterWhistleblow": "Disclosure"
+  },
+  "feedback": {
+    "modalTitle": "⭐ Rate Deal",
+    "counterparty": "Deal Participant",
+    "ratingLabel": "How did it go?",
+    "tagsLabel": "Select highlights (up to 4):",
+    "dualBlindInfo": "Fair review: ratings are revealed simultaneously once both sides submit.",
+    "submit": "Submit Rating"
+  }
+}

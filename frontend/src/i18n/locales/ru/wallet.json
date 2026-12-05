@@ -1,0 +1,94 @@
+{
+  "title": "Кошелек",
+  "tabs": {
+    "overview": "Обзор",
+    "send": "Отправить",
+    "deposit": "Пополнить",
+    "history": "История"
+  },
+  "overview": {
+    "totalBalance": "Общий баланс",
+    "tonBalance": "{{amount}} TON",
+    "usdtBalance": "{{amount}} USDT",
+    "fiatEquivalent": "≈ {{fiat}}",
+    "connectWallet": "Подключить TON Connect",
+    "disconnect": "Отключить кошелек",
+    "connectedAs": "Подключен: {{address}}",
+    "quickSend": "Отправить",
+    "quickReceive": "Получить",
+    "refreshBalances": "Обновить баланс"
+  },
+  "send": {
+    "recipientLabel": "Адрес получателя или .ton домен",
+    "recipientPlaceholder": "EQ... или domain.ton",
+    "amountLabel": "Сумма перевода",
+    "amountPlaceholder": "0.00",
+    "memoLabel": "Комментарий (Memo / Tag)",
+    "memoPlaceholder": "Опционально",
+    "assetSelect": "Валюта",
+    "available": "Доступно: {{amount}} {{symbol}}",
+    "sendButton": "Отправить {{amount}} {{symbol}}",
+    "confirming": "Подписание транзакции в кошельке...",
+    "success": "Перевод успешно отправлен!",
+    "invalidAddress": "Некорректный адрес сети TON",
+    "insufficientFunds": "Недостаточно средств на балансе"
+  },
+  "deposit": {
+    "title": "Пополнение баланса",
+    "desc": "Отправьте TON или USDT на ваш персональный адрес:",
+    "copyAddress": "Скопировать адрес",
+    "shareQr": "Поделиться QR-кодом",
+    "warning": "Отправляйте только активы сети TON (The Open Network). Отправка других токенов приведет к их безвозвратной потере."
+  },
+  "history": {
+    "title": "История транзакций",
+    "empty": "Транзакции отсутствуют",
+    "incoming": "Входящий перевод",
+    "outgoing": "Исходящий перевод",
+    "fee": "Комиссия сети: {{fee}} TON",
+    "viewExplorer": "Посмотреть в TonScan"
+  },
+  "inChat": {
+    "transferButton": "Перевести в чате",
+    "invoiceButton": "Выставить счет",
+    "receiptTitle": "Квитанция перевода TON",
+    "receiptSent": "Вы отправили {{amount}} {{currency}}",
+    "receiptReceived": "Вы получили {{amount}} {{currency}}",
+    "invoiceTitle": "Счет на оплату",
+    "payInvoice": "Оплатить {{amount}} {{currency}}",
+    "invoicePaid": "Счет оплачен"
+  },
+  "paperWallet": {
+    "title": "Новый кошелёк (12 секретных слов)",
+    "desc": "Приватные ключи остаются только на вашем устройстве — доступ есть только у вас.",
+    "generateButton": "Создать новый адрес",
+    "mnemonicTitle": "Новый кошелёк (12 секретных слов)",
+    "saveWarning": "Запишите эти 12 слов в надёжном месте. Они хранятся только у вас."
+  },
+  "hub": {
+    "title": "Кошелёк TON и USDT",
+    "connectBannerTitle": "Личный кошелёк для быстрых переводов",
+    "connectBannerDesc": "Подключите ваш кошелёк в 1 касание — переводите TON и USDT прямо в чатах и оплачивайте сделки без комиссии сервиса.",
+    "selectWallet": "Выберите удобный кошелёк:",
+    "popularBadge": "Популярный",
+    "watchOnlyPresets": "Примеры публичных кошельков (просмотр баланса):",
+    "watchOnlyMonitoring": "Только просмотр",
+    "customAddressTitle": "Просмотр баланса по адресу кошелька",
+    "customAddressDesc": "Введите публичный адрес кошелька TON (начинается на UQ... или EQ...), чтобы отслеживать баланс и готовить переводы:",
+    "connectAddressButton": "Подключить адрес",
+    "checkingAddress": "Проверка адреса...",
+    "moreOptionsToggle": "Создать новый кошелёк (12 слов) или посмотреть пример",
+    "useGeneratedWallet": "Подключить этот кошелёк"
+  },
+  "invoice": {
+    "title": "Счет на оплату",
+    "statusPending": "Ожидает оплаты",
+    "statusCompleted": "Оплачен",
+    "statusExpired": "Срок действия истек",
+    "payButton": "Оплатить {{amount}} {{currency}}"
+  },
+  "receipt": {
+    "title": "Квитанция перевода",
+    "txHash": "Хэш транзакции"
+  }
+}

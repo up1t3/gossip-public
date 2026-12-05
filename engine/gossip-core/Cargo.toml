@@ -1,0 +1,30 @@
+[package]
+name = "gossip-core"
+version = "0.3.0"
+edition = "2021"
+description = "Pure-Rust cryptographic & semantic core for Gossip (FIPS 203 ML-KEM-768, RFC 7748 X25519, BLAKE3 SimHash, O(log N) TreeKEM)"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+android-jni = ["dep:jni"]
+
+[dependencies]
+ml-kem = { version = "0.2", default-features = false, features = ["deterministic", "zeroize"] }
+x25519-dalek = { version = "2", default-features = false, features = ["static_secrets", "alloc", "zeroize"] }
+aes-gcm = { version = "0.10", default-features = false, features = ["aes", "alloc"] }
+hkdf = { version = "0.12", default-features = false }
+sha2 = { version = "0.10", default-features = false }
+blake3 = { version = "1", default-features = false, features = ["pure"] }
+zeroize = { version = "1", default-features = false, features = ["alloc"] }
+jni = { version = "0.21", optional = true }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
